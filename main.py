@@ -10,6 +10,8 @@ from app import database
 from app.login_window import LoginWindow
 
 
+import utils.transport
+import utils.session
 def main():
     database.init_db()
     root = tk.Tk()

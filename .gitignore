@@ -6,7 +6,6 @@ __pycache__/
 *.sqlite3
 
 .idea/
-.vscode/
 *.iml
 
 venv/
@@ -20,3 +19,5 @@ dist/
 
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
