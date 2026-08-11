@@ -1,0 +1,10 @@
+# Core application (login, CRUD, search, dark mode, CSV export) uses only
+# the Python standard library: tkinter, sqlite3, hashlib, csv, re.
+# No install is required beyond a standard Python 3 installation with
+# Tk support.
+#
+# PDF export (File > Export PDF) uses reportlab, which is not part of the
+# standard library. It is optional: if it is not installed, the app still
+# runs and every other feature works, and PDF export shows a clear message
+# instead of crashing.
+reportlab>=4.0
